@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Opportunity Radar — stop searching, start prioritising</title>
+<meta name="description" content="Local-first opportunity intelligence. Scans hundreds of freelance and consulting listings and shows only the few worth your time, ranked by expected value per hour. AI optional.">
+<link rel="icon" href="brand/opportunity-radar-icon.svg">
+<meta property="og:title" content="Opportunity Radar">
+<meta property="og:description" content="Shows you the few opportunities actually worth your time, and explains why.">
+<meta property="og:image" content="brand/opportunity-radar-social.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--navy:#16233f;--navy2:#22406e;--ink:#1d2433;--muted:#65708a;--line:#e2e7ef;
+      --bg:#f6f8fb;--card:#fff;--green:#2f7d55;--greenbg:#e6f4ec}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.65;
+  font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--navy2)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{background:linear-gradient(160deg,#0f1a30,#1b2c4e);color:#fff;padding:26px 0 64px}
+header .bar{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header .bar img{height:38px}
+header nav{margin-left:auto;display:flex;gap:20px;flex-wrap:wrap}
+header nav a{color:#b6c4dc;text-decoration:none;font-size:14.5px}
+header nav a:hover{color:#fff}
+h1{font-size:46px;line-height:1.12;margin:44px 0 14px;letter-spacing:-.02em}
+h1 span{color:#4cc98a}
+.lede{font-size:19px;color:#c3d0e4;max-width:660px;margin:0 0 26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.btn{display:inline-block;background:#4cc98a;color:#0f1a30;border-radius:8px;padding:12px 22px;
+  text-decoration:none;font-weight:700;font-size:15px}
+.btn.sec{background:transparent;color:#cfdcef;border:1px solid #3c517c}
+.chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}
+.chips span{background:#22365c;color:#cfdcef;border-radius:16px;padding:5px 13px;font-size:13px}
+section{padding:56px 0}
+h2{font-size:28px;margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 26px;max-width:720px}
+.shot{width:100%;border:1px solid var(--line);border-radius:10px;display:block;
+  box-shadow:0 8px 28px rgba(22,35,63,.10)}
+.shot-wrap{margin:-46px 0 0;position:relative;z-index:2}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px}
+.card h3{margin:0 0 7px;font-size:16.5px}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+pre{background:var(--navy);color:#dbe6f6;padding:18px 20px;border-radius:10px;overflow-x:auto;
+  font-size:13.5px;line-height:1.7}
+pre b{color:#4cc98a;font-weight:600}
+table{width:100%;border-collapse:collapse;font-size:14.5px;background:var(--card);
+  border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th{background:#eef2f8;text-align:left;padding:11px 13px;font-size:12.5px;text-transform:uppercase;
+  letter-spacing:.04em;color:var(--navy)}
+td{padding:11px 13px;border-top:1px solid var(--line);vertical-align:top}
+.tag{display:inline-block;border-radius:11px;padding:2px 9px;font-size:11.5px;font-weight:700}
+.t-obs{background:var(--greenbg);color:var(--green)}
+.t-est{background:#fdf1d6;color:#8a6100}
+.t-asm{background:#f0f1f4;color:var(--muted)}
+.alt{background:#eef2f8}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;
+  margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{color:var(--muted);margin:10px 0 0;font-size:14.5px}
+footer{background:var(--navy);color:#9fb0cc;padding:38px 0;font-size:13.5px}
+footer a{color:#cfdcef}
+.note{background:#fff8e6;border:1px solid #f0e2bb;border-radius:8px;padding:13px 16px;
+  font-size:14px;color:#5c4b16}
+@media(max-width:720px){h1{font-size:33px}.shot-wrap{margin-top:-20px}section{padding:40px 0}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="bar">
+      <img src="brand/opportunity-radar-logo-1024.png" alt="Opportunity Radar">
+      <nav>
+        <a href="#how">How it works</a>
+        <a href="#screens">Screens</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://github.com/elvissamudio/opportunity-radar">GitHub</a>
+      </nav>
+    </div>
+    <h1>Stop searching.<br><span>Start prioritising.</span></h1>
+    <p class="lede">Opportunity Radar scans hundreds of freelance, contract and consulting
+      listings and shows you only the few worth your time — ranked by what they pay per hour of
+      <em>your</em> time, with the reasoning shown.</p>
+    <div class="cta">
+      <a class="btn" href="https://github.com/elvissamudio/opportunity-radar/releases">Download the release candidate</a>
+      <a class="btn sec" href="https://github.com/elvissamudio/opportunity-radar">View on GitHub</a>
+    </div>
+    <div class="chips">
+      <span>AI optional</span><span>Local-first</span><span>No account</span>
+      <span>Ranked by EV / hour</span><span>English · Español</span><span>Python 3.9+</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap shot-wrap">
+  <img class="shot" src="images/01-morning-brief.jpg" alt="The Morning Brief">
+</div>
+
+<section class="wrap">
+  <h2>A job board shows you everything. That is the problem.</h2>
+  <p class="sub">A morning spent reading 400 postings to find three worth bidding on is a morning
+    you did not get paid for — and the three you picked were chosen on a hunch.</p>
+  <div class="grid">
+    <div class="card"><h3>It filters, it does not search</h3>
+      <p>If it looks at 400 candidates and shows you 4, it is working correctly. An empty brief is
+      a real answer, not a failure.</p></div>
+    <div class="card"><h3>It ranks by your hour, not their budget</h3>
+      <p>Expected value per hour of your own time, counting the hours you spend on the bids that
+      lose.</p></div>
+    <div class="card"><h3>It shows its work</h3>
+      <p>Every score lists its components, the gates that capped it and the preferences that moved
+      it. Nothing changes silently.</p></div>
+  </div>
+</section>
+
+<section class="alt" id="how"><div class="wrap">
+  <h2>How the ranking works</h2>
+  <p class="sub">One number decides the order, and it is written down in full — in the product,
+    in the docs and in the code.</p>
+<pre>what we could invoice     what you would realistically charge — <b>never above the client's budget</b>
+ − platform fee           Freelancer 10%, PeoplePerHour 20%, direct clients 0%
+ − team cost              only the hours you would actually delegate
+ = left for your hours
+ × win probability        = <b>EXPECTED VALUE</b>
+ ÷ (proposal time + your delivery hours × win probability) = <b>EV PER HOUR</b></pre>
+  <div class="grid" style="margin-top:22px">
+    <div class="card"><h3>The budget is a ceiling, not your revenue</h3>
+      <p>An $850 posting where you would bid $354 is worth 8.5% × $354 minus fees — not 8.5% ×
+      $850.</p></div>
+    <div class="card"><h3>Not everything is a project fee</h3>
+      <p>Commission-only postings, salaried job listings and "$10 – $100,000" placeholder ranges
+      are labelled and are not ranked as though they pay.</p></div>
+    <div class="card"><h3>Capability multiplies</h3>
+      <p>A big budget on work you cannot do is worth nothing, so fit multiplies the whole score
+      rather than adding a few points to it.</p></div>
+  </div>
+</div></section>
+
+<section class="wrap">
+  <h2>Every number says where it came from</h2>
+  <p class="sub">The difference between "this client has 4 bids" and "we assumed 12% because
+    nobody said" is the difference between a fact and a guess. Both appear as numbers on a screen,
+    so both are labelled.</p>
+  <table>
+    <tr><th>Tag</th><th>Means</th><th>Examples</th></tr>
+    <tr><td><span class="tag t-obs">observed</span></td><td>The source published it</td>
+        <td>Budget, proposal count, posting date, client spend</td></tr>
+    <tr><td><span class="tag t-est">estimated</span></td><td>Derived by a documented formula</td>
+        <td>Hours, win probability, expected value, recommended price</td></tr>
+    <tr><td><span class="tag t-asm">assumed</span></td><td>A fallback, because data was missing</td>
+        <td>Competition when unpublished, platform fee</td></tr>
+  </table>
+  <p class="sub" style="margin-top:18px">Only the first is a fact. The product will not present a
+    guess as a measurement.</p>
+</section>
+
+<section class="alt" id="screens"><div class="wrap">
+  <h2>Screens</h2>
+  <p class="sub">All screenshots use a labelled demo dataset — never real listings, never real
+    customer data.</p>
+  <img class="shot" src="images/03-opportunity-detail.jpg" alt="Opportunity detail with economics and provenance" style="margin-bottom:18px">
+  <img class="shot" src="images/02-opportunities.jpg" alt="Opportunities list" style="margin-bottom:18px">
+  <img class="shot" src="images/04-preferences.jpg" alt="Preferences">
+</div></section>
+
+<section class="wrap">
+  <h2>Tell it what you want</h2>
+  <p class="sub">What you <em>can do</em> and what you <em>want</em> are different questions, and
+    they are stored separately.</p>
+  <div class="grid">
+    <div class="card"><h3>Hard constraints eliminate</h3>
+      <p>Minimum budget, maximum hours of your time, maximum competitors, no commission-only, no
+      salaried roles, banned keywords. Anything that violates one leaves the list and says which
+      rule it broke.</p></div>
+    <div class="card"><h3>Soft preferences re-rank</h3>
+      <p>Preferred industries, skills, work types, languages, fixed price, fast payout. Every
+      effect is written onto the opportunity itself.</p></div>
+    <div class="card"><h3>Nothing is hidden</h3>
+      <p>Rejected candidates are kept and auditable, so you can check the radar is not throwing
+      away work you wanted.</p></div>
+  </div>
+</section>
+
+<section class="alt" id="privacy"><div class="wrap">
+  <h2>Local-first, stated precisely</h2>
+  <p class="sub">Your database, profile and preferences live on your computer. No account, no
+    cloud sync, no telemetry, no analytics.</p>
+  <div class="note"><strong>What we will not claim:</strong> that "nothing ever leaves your
+    computer". Scanning makes requests to the sources you enable, and if you configure an AI
+    provider, what you send it is governed by that provider. Both are things you turn on
+    deliberately.</div>
+  <div class="grid" style="margin-top:20px">
+    <div class="card"><h3>AI is optional and off by default</h3>
+      <p>With no provider configured you get scanning, filtering, scoring, preferences, the brief,
+      the pipeline and history — the whole core product. Bring your own key if you want more;
+      local models are preferred so text stays on your machine.</p></div>
+    <div class="card"><h3>Your data is one file</h3>
+      <p>SQLite in <code>~/.opportunity-radar/</code>. Back it up, move it to a new laptop, or
+      delete it. Backups exclude your API keys by design.</p></div>
+    <div class="card"><h3>Sources are read within their rules</h3>
+      <p>Public APIs, official feeds and pages robots.txt permits. Where a site's terms prohibit
+      automated access, we do not build a scraper — we reclassify the source and you paste listings
+      in by hand.</p></div>
+  </div>
+</div></section>
+
+<section class="wrap" id="faq">
+  <h2>Questions</h2>
+  <details><summary>Does it apply to jobs for me?</summary>
+    <p>No. It decides what is worth your attention and explains why. You write the proposal.</p></details>
+  <details><summary>Do I need an OpenAI key?</summary>
+    <p>No. The entire core product runs with no AI configured at all.</p></details>
+  <details><summary>Will it make me money?</summary>
+    <p>Unknown, and anyone who tells you otherwise is guessing. It improves how you choose what to
+    bid on. Whether that converts is measured on your own Pipeline page, from your own results.</p></details>
+  <details><summary>Why did it show me nothing today?</summary>
+    <p>Because nothing cleared the bar — a real answer. If your own rules caused it, the brief says
+    how many were excluded by your preferences and links straight to them.</p></details>
+  <details><summary>Why isn't a particular site included?</summary>
+    <p>Some sites' published terms prohibit automated navigation even when listings are publicly
+    visible. Rather than build a scraper anyway, those are classified MANUAL or ASSISTED with the
+    evidence recorded.</p></details>
+  <details><summary>Can I use it on my phone?</summary>
+    <p>On your own Wi-Fi, if you enable it. There is no password, so it is local-network access —
+    not secure internet access.</p></details>
+  <details><summary>What state is it in?</summary>
+    <p>Version 0.3.1-rc1 — a release candidate. It works and is in daily use, but it has not yet
+    been installed on a second physical computer, and win probability is not yet calibrated against
+    real outcomes.</p></details>
+</section>
+
+<footer><div class="wrap">
+  <p><strong>Opportunity Radar</strong> — local-first opportunity intelligence.
+     Version 0.3.1-rc1 (release candidate).</p>
+  <p>Job data from
+     <a href="https://www.freelancer.com" rel="follow">Freelancer.com</a>,
+     <a href="https://www.peopleperhour.com" rel="follow">PeoplePerHour</a>,
+     <a href="https://remoteok.com" rel="follow">Remote OK</a>,
+     <a href="https://weworkremotely.com" rel="follow">We Work Remotely</a> and
+     <a href="https://news.ycombinator.com" rel="follow">Hacker News</a>.</p>
+  <p>Scores and hour estimates are model estimates, not observed facts, and not a promise of
+     income. Copyright © 2026. All rights reserved.</p>
+</div></footer>
+
+</body>
+</html>

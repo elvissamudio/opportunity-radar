@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64"
+     role="img" aria-label="Opportunity Radar icon">
+  <title>Opportunity Radar</title>
+  <!-- Favicon build: two rings instead of three, no gradient, thicker strokes.
+       At 16px the detailed mark turns to mud, so this is a separate drawing
+       rather than a scaled one. -->
+  <rect width="64" height="64" rx="14" fill="#16233f"/>
+  <g fill="none" stroke="#4a628f" stroke-width="3">
+    <circle cx="32" cy="32" r="21"/>
+    <circle cx="32" cy="32" r="11" stroke-opacity=".7"/>
+  </g>
+  <path d="M32 32 L32 8" stroke="#4cc98a" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="45" cy="23" r="6" fill="#4cc98a"/>
+</svg>

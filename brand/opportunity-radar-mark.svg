@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128"
+     role="img" aria-label="Opportunity Radar mark">
+  <title>Opportunity Radar</title>
+  <!-- A radar scope: three range rings, one sweep, one signal that stands out.
+       The whole product is "most of what you see is noise; this one is not",
+       so the mark says exactly that and nothing else. -->
+  <defs>
+    <linearGradient id="sweep" x1="64" y1="64" x2="118" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2f7d55" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#2f7d55" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <circle cx="64" cy="64" r="60" fill="#16233f"/>
+  <g fill="none" stroke="#3d5480" stroke-width="2">
+    <circle cx="64" cy="64" r="44"/>
+    <circle cx="64" cy="64" r="29" stroke-opacity=".72"/>
+    <circle cx="64" cy="64" r="14" stroke-opacity=".5"/>
+  </g>
+  <path d="M64 64 L64 12 A52 52 0 0 1 100 27 Z" fill="url(#sweep)"/>
+  <path d="M64 64 L64 12" stroke="#4cc98a" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- the one that matters -->
+  <circle cx="90" cy="47" r="9" fill="#4cc98a" fill-opacity=".22"/>
+  <circle cx="90" cy="47" r="5" fill="#4cc98a"/>
+  <!-- the noise it filtered out -->
+  <circle cx="42" cy="86" r="3" fill="#7f92b4" fill-opacity=".55"/>
+  <circle cx="79" cy="90" r="2.5" fill="#7f92b4" fill-opacity=".4"/>
+  <circle cx="38" cy="52" r="2.5" fill="#7f92b4" fill-opacity=".45"/>
+</svg>
